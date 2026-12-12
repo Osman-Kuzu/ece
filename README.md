@@ -10,7 +10,9 @@ cargo run --quiet
 ece: 0.175
 ```
 
-The command exits successfully when the input passes the check.
+## How it works
+
+The program places each probability in an equal-width confidence bin, compares the bin's mean confidence with its observed accuracy, and weights that gap by the number of samples in the bin. It adds those weighted gaps into the reported expected calibration error.
 
 ```
 cargo test
@@ -18,4 +20,4 @@ cargo test
 
 No third-party crates are used.
 
-What is not built yet is in [ROADMAP.md](ROADMAP.md): CSV or JSONL input, adaptive binning, and confidence intervals.
+Further work is tracked in [ROADMAP.md](ROADMAP.md).
